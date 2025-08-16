@@ -1,0 +1,32 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.log
+
+# Dossiers de développement
+node_modules/
+.vscode/
+.idea/
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+*~
+
+# Fichiers de cache
+.cache/
+.temp/
+
+# Fichiers d'environnement
+.env
+.env.local
+.env.production
+
+# Fichiers de build
+dist/
+build/ 

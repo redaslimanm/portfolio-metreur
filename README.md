@@ -1,210 +1,107 @@
-# Portfolio Maître d'Œuvre Génie Civil
+# Portfolio - Slimani Otmane
 
-Un portfolio professionnel et moderne pour présenter les compétences et réalisations d'un maître d'œuvre en génie civil.
+## 🏗️ Métreur en Génie Civil
 
-## 🏗️ Description
+Portfolio professionnel présentant mes compétences, projets et expériences dans le domaine du métrage et de l'estimation des prix en génie civil.
 
-Ce portfolio présente de manière professionnelle l'expertise d'un maître d'œuvre en génie civil, incluant :
-- **Compétences techniques** : conception, supervision, calculs structurels
-- **Projets réalisés** : infrastructures, bâtiments, ouvrages d'art
-- **Expérience professionnelle** : parcours et réalisations
-- **Contact** : formulaire de contact et informations
+## 🚀 Technologies Utilisées
 
-## ✨ Fonctionnalités
-
-### 🎨 Design
-- Interface moderne et professionnelle
-- Design responsive (mobile, tablette, desktop)
-- Animations fluides et transitions élégantes
-- Palette de couleurs professionnelle (bleu, gris, blanc)
-
-### 📱 Responsive
-- Navigation mobile avec menu hamburger
-- Adaptation automatique à tous les écrans
-- Optimisation pour les appareils tactiles
-
-### 🚀 Interactivité
-- Navigation fluide entre les sections
-- Animations au scroll
-- Formulaire de contact fonctionnel
-- Notifications système
-- Effets de hover et transitions
-
-### ♿ Accessibilité
-- Navigation au clavier
-- Attributs ARIA
-- Contraste optimisé
-- Structure sémantique
-
-## 🛠️ Technologies Utilisées
-
-- **HTML5** : Structure sémantique
-- **CSS3** : Styles modernes avec Grid et Flexbox
-- **JavaScript ES6+** : Interactivité et animations
-- **Font Awesome** : Icônes professionnelles
-- **Google Fonts** : Typographie Inter
+- **HTML5** - Structure sémantique
+- **CSS3** - Design moderne et responsive
+- **JavaScript** - Interactivité et animations
+- **Font Awesome** - Icônes
+- **SweetAlert2** - Modales personnalisées
 
 ## 📁 Structure du Projet
 
 ```
 otman/
-├── index.html          # Page principale du portfolio
+├── index.html          # Page d'accueil
+├── contact.html        # Page de contact
 ├── styles.css          # Styles CSS
-├── script.js           # JavaScript et interactions
-└── README.md           # Documentation du projet
+├── script.js           # JavaScript
+├── README.md           # Documentation
+└── images/             # Images et ressources
 ```
 
-## 🚀 Installation et Utilisation
+## 🎨 Fonctionnalités
 
-### 1. Cloner ou télécharger le projet
-```bash
-git clone [url-du-repo]
-cd otman
-```
+### Page d'Accueil
+- **Section Hero** avec carrousel d'images
+- **À propos de moi** avec présentation professionnelle
+- **Compétences** détaillées avec modales interactives
+- **Projets** réalisés avec galerie d'images
+- **Expérience** professionnelle avec timeline
+- **Contact** avec formulaire
 
-### 2. Ouvrir dans un navigateur
-- Double-cliquer sur `index.html`
-- Ou ouvrir avec un serveur local
+### Page Contact
+- **Informations de contact** complètes
+- **Formulaire de contact** fonctionnel
+- **Disponibilités** et services proposés
+- **Liens sociaux** professionnels
 
-### 3. Personnalisation
-- Modifier le contenu dans `index.html`
-- Ajuster les couleurs dans `styles.css`
-- Personnaliser les animations dans `script.js`
+## 🛠️ Installation et Déploiement
 
-## 🎯 Sections du Portfolio
+### Déploiement Local
+1. Clonez le repository
+2. Ouvrez `index.html` dans votre navigateur
+3. Ou utilisez un serveur local (XAMPP, Live Server, etc.)
 
-### 🏠 Accueil
-- Titre principal et description
-- Statistiques clés (expérience, projets, satisfaction)
-- Appels à l'action
-
-### ⚡ Compétences
-- 6 compétences principales avec icônes
-- Description détaillée de chaque expertise
-- Animation au scroll
-
-### 🏗️ Projets
-- Galerie de projets réalisés
-- Informations détaillées (budget, durée, catégorie)
-- Images placeholder avec icônes
-
-### 📈 Expérience
-- Timeline professionnelle
-- Parcours chronologique
-- Détails des postes occupés
-
-### 📞 Contact
-- Informations de contact
-- Formulaire fonctionnel
-- Liens vers réseaux sociaux
-
-## 🎨 Personnalisation
-
-### Couleurs
-Les couleurs principales sont définies dans `styles.css` :
-- **Bleu principal** : `#2563eb`
-- **Bleu foncé** : `#1d4ed8`
-- **Gris foncé** : `#1e293b`
-- **Gris moyen** : `#64748b`
-- **Gris clair** : `#e2e8f0`
-
-### Typographie
-- **Police principale** : Inter (Google Fonts)
-- **Tailles** : Responsive et adaptatives
-- **Hiérarchie** : Titres, sous-titres, corps de texte
-
-### Animations
-- **Durée** : 0.3s à 0.6s
-- **Easing** : ease, ease-in-out
-- **Triggers** : Scroll, hover, focus
-
-## 📱 Responsive Breakpoints
-
-- **Desktop** : > 768px
-- **Tablette** : 768px - 480px
-- **Mobile** : < 480px
-
-## 🔧 Fonctionnalités JavaScript
-
-### Navigation
-- Menu mobile responsive
-- Défilement fluide
-- Animation de la navbar
-
-### Animations
-- Apparition progressive des éléments
-- Animation des statistiques
-- Effet parallaxe léger
-
-### Formulaire
-- Validation des champs
-- Notifications système
-- Gestion des erreurs
-
-## 🚀 Optimisations
-
-### Performance
-- CSS optimisé
-- JavaScript non-bloquant
-- Images optimisées (placeholders)
-
-### SEO
-- Structure HTML sémantique
-- Meta tags appropriés
-- Hiérarchie des titres
-
-### Accessibilité
-- Navigation au clavier
-- Attributs ARIA
-- Contraste suffisant
-
-## 📝 Personnalisation du Contenu
-
-### Informations personnelles
-Modifier dans `index.html` :
-- Nom et titre
-- Statistiques
-- Expérience professionnelle
-- Coordonnées de contact
-
-### Projets
-Ajouter/modifier les projets dans la section correspondante :
-- Nom du projet
-- Catégorie
-- Description
-- Budget et durée
-- Image (remplacer les placeholders)
-
-### Compétences
-Adapter les compétences selon le profil :
-- Ajouter/supprimer des cartes
-- Modifier les icônes
-- Ajuster les descriptions
-
-## 🌐 Déploiement
-
-### Hébergement statique
+### Déploiement Web
+Le site est prêt pour être déployé sur :
 - GitHub Pages
 - Netlify
 - Vercel
-- Serveur web classique
+- Firebase Hosting
 
-### Configuration
-- Aucune configuration serveur requise
-- Fichiers statiques uniquement
-- Compatible tous navigateurs modernes
+## 📱 Responsive Design
 
-## 📞 Support
+Le site est entièrement responsive et optimisé pour :
+- Desktop (1200px+)
+- Tablet (768px - 1199px)
+- Mobile (320px - 767px)
 
-Pour toute question ou personnalisation :
-- Modifier directement les fichiers
-- Adapter le contenu à vos besoins
-- Personnaliser les couleurs et styles
+## 🎯 Sections Principales
+
+### Compétences
+- **Métrage et Estimation** : Calculs de quantités, devis, etc.
+- **Logiciels Spécialisés** : AutoCAD, Revit, Navisworks, etc.
+- **Normes et Standards** : DTU, Eurocodes, etc.
+- **Gestion de Projet** : Planning, coordination, suivi
+
+### Projets Réalisés
+- Projets résidentiels et commerciaux
+- Infrastructure et génie civil
+- Rénovation et réhabilitation
+- Estimation et devis
+
+### Expérience Professionnelle
+- **Bader Beton** - Métreur
+- **Expert PTN** - Estimation des prix
+- **Manitrap** - Gestion de projet
+- **Sahaf** - Métrage et devis
+- **SEITA** - Génie civil
+
+## 📞 Contact
+
+- **Email** : [Votre email]
+- **Téléphone** : [Votre numéro]
+- **LinkedIn** : [Votre profil LinkedIn]
+- **Localisation** : [Votre ville/région]
+
+## 🔧 Personnalisation
+
+Pour personnaliser le portfolio :
+
+1. **Informations personnelles** : Modifiez le contenu dans `index.html`
+2. **Images** : Remplacez les images dans le dossier `images/`
+3. **Couleurs** : Modifiez les variables CSS dans `styles.css`
+4. **Fonctionnalités** : Ajoutez du JavaScript dans `script.js`
 
 ## 📄 Licence
 
-Ce projet est libre d'utilisation et de modification.
+Ce projet est sous licence MIT. Libre d'utilisation et de modification.
 
 ---
 
-**Portfolio créé avec ❤️ pour les professionnels du génie civil** 
+**Développé avec ❤️ pour présenter mes compétences en métrage et génie civil** 
