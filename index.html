@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Maître d'Œuvre Génie Civil</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-drafting-compass"></i>
+                <span>Maître d'Œuvre</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link"><i class="fas fa-home"></i> Accueil</a></li>
+                <li><a href="#competences" class="nav-link"><i class="fas fa-tools"></i> Compétences</a></li>
+                <li><a href="#projets" class="nav-link"><i class="fas fa-project-diagram"></i> Projets</a></li>
+                <li><a href="#experience" class="nav-link"><i class="fas fa-briefcase"></i> Expérience</a></li>
+                <li><a href="contact.html" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section À propos de moi -->
+            <section id="accueil" class="hero">
+            <!-- Carrousel d'images en haut -->
+            <div class="hero-carousel">
+                <div class="carousel-container">
+                    <div class="carousel-slide active">
+                        <img src="38c0ce4bc4fd14d3b63f38daf01e2bb451cf09f0.jpeg" alt="Projet Génie Civil 1" class="carousel-image">
+                        <div class="carousel-overlay">
+                            <h2 class="carousel-title">Bienvenue sur mon portfolio</h2>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="LPGCC1.jpg" alt="Projet Génie Civil 2" class="carousel-image">
+                        <div class="carousel-overlay">
+                            <h2 class="carousel-title">Bienvenue sur mon portfolio</h2>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="Untitled1.jpeg" alt="Projet Génie Civil 3" class="carousel-image">
+                        <div class="carousel-overlay">
+                            <h2 class="carousel-title">Bienvenue sur mon portfolio</h2>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="Untitled.jpeg" alt="Projet Génie Civil 4" class="carousel-image">
+                        <div class="carousel-overlay">
+                            <h2 class="carousel-title">Bienvenue sur mon portfolio</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                    <span class="indicator" data-slide="3"></span>
+                </div>
+            </div>
+            
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-header">
+                        <div class="hero-badge">
+                            <i class="fas fa-user-tie"></i>
+                            <span>Technicien Spécialisé</span>
+                        </div>
+                        <h1 class="hero-title">À propos de moi</h1>
+                        <p class="hero-intro">Passionné par l'excellence technique et l'innovation dans le génie civil</p>
+                    </div>
+                    
+                    <div class="hero-description">
+                        <div class="hero-paragraph">
+                            <div class="paragraph-icon">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="paragraph-content">
+                                <h3>Profil Professionnel</h3>
+                                <p>Je suis <strong>Othmane Slimani</strong>, technicien spécialisé en génie civil – option métreur, avec une expertise approfondie dans la précision, l'optimisation et l'innovation dans le domaine du bâtiment et des travaux publics.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-paragraph">
+                            <div class="paragraph-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <div class="paragraph-content">
+                                <h3>Expertise Technique</h3>
+                                <p>Fort d'expériences variées en études techniques, métré, modélisation BIM et suivi de chantier, j'assure la maîtrise complète du cycle de vie d'un projet, de la conception à la réception finale.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-paragraph">
+                            <div class="paragraph-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="paragraph-content">
+                                <h3>Vision Entrepreneuriale</h3>
+                                <p>Membre actif du club <strong>Enactus</strong>, j'apporte une vision entrepreneuriale et collaborative dans mes missions, combinant expertise technique et approche innovante.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Précision & Qualité</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Innovation BIM</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Gestion de Projet</span>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-buttons">
+                        <a href="#projets" class="btn btn-primary">
+                            <i class="fas fa-project-diagram"></i>
+                            Voir mes projets
+                        </a>
+                        <a href="contact.html" class="btn btn-secondary">
+                            <i class="fas fa-envelope"></i>
+                            Me contacter
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-image-container">
+                        <img src="WhatsApp Image 2025-08-10 at 14.04.00.jpeg" alt="Othmane Slimani - Technicien Génie Civil" class="profile-image">
+                    </div>
+                    <div class="profile-caption">
+                            <div class="profile-badge">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Technicien Spécialisé</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="skills">
+        <div class="container">
+            <h2 class="section-title">Compétences Techniques</h2>
+            <div class="skills-grid">
+                
+                <!-- 1. Études techniques et préparation de projet -->
+                <div class="skill-card" data-skill="etudes-techniques">
+                    <div class="skill-image">
+                        <div class="image-placeholder">
+                            <img src="5d397e07d700000053eae9d0.jpg" alt="Études techniques" class="skill-card-image">
+                        </div>
+                    </div>
+                    <div class="skill-content">
+                        <div class="skill-icon">
+                            <i class="fas fa-drafting-compass"></i>
+                        </div>
+                        <h3>1. Études techniques et préparation de projet</h3>
+                        <p class="skill-description">Analyse des plans architecturaux, structurels et VRD. Gestion des documents contractuels (CCTP, BPU, DPGF). Prédimensionnement selon normes marocaines.</p>
+                        <button class="btn btn-primary skill-btn" onclick="showSkillDetails('etudes-techniques')">
+                            <i class="fas fa-eye"></i>
+                            Voir plus
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. Modélisation BIM et extraction de données -->
+                <div class="skill-card" data-skill="bim-modelisation">
+                    <div class="skill-image">
+                        <div class="image-placeholder">
+                            <img src="NavVis-scan-to-BIM-3-header.jpg" alt="Modélisation BIM" class="skill-card-image">
+                        </div>
+                    </div>
+                    <div class="skill-content">
+                        <div class="skill-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <h3>2. Modélisation BIM et extraction de données</h3>
+                        <p class="skill-description">Modélisation 3D sur Revit Architecture/Structure. Simulation 4D avec Navisworks. Extraction automatique des quantités et détection des clashs.</p>
+                        <button class="btn btn-primary skill-btn" onclick="showSkillDetails('bim-modelisation')">
+                            <i class="fas fa-eye"></i>
+                            Voir plus
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 3. Métré et estimation -->
+                <div class="skill-card" data-skill="metre-estimation">
+                    <div class="skill-image">
+                        <div class="image-placeholder">
+                            <img src="Métré et Estimation Des Prix.JPG" alt="Métré et estimation" class="skill-card-image">
+                        </div>
+                    </div>
+                    <div class="skill-content">
+                        <div class="skill-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>3. Métré et estimation</h3>
+                        <p class="skill-description">Métrés quantitatifs et estimatifs. Analyse des prix unitaires. Tableaux comparatifs fournisseurs. Calculs via Excel, CYPE et Covadis.</p>
+                        <button class="btn btn-primary skill-btn" onclick="showSkillDetails('metre-estimation')">
+                            <i class="fas fa-eye"></i>
+                            Voir plus
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 4. Planification et gestion des délais -->
+                <div class="skill-card" data-skill="planification-delais">
+                    <div class="skill-image">
+                        <div class="image-placeholder">
+                            <img src="WhatsApp Image 2025-08-10 at 14.55.10.jpeg" alt="Planification et gestion des délais" class="skill-card-image">
+                        </div>
+                    </div>
+                    <div class="skill-content">
+                        <div class="skill-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>4. Planification et gestion des délais</h3>
+                        <p class="skill-description">Plannings manuels détaillés. MS Project pour suivi. Intégration 4D. Optimisation des délais et identification du chemin critique.</p>
+                        <button class="btn btn-primary skill-btn" onclick="showSkillDetails('planification-delais')">
+                            <i class="fas fa-eye"></i>
+                            Voir plus
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 5. Suivi et contrôle de chantier -->
+                <div class="skill-card" data-skill="suivi-chantier">
+                    <div class="skill-image">
+                        <div class="image-placeholder">
+                            <img src="Untitlewwd.jpeg" alt="Suivi et contrôle de chantier" class="skill-card-image">
+                        </div>
+                    </div>
+                    <div class="skill-content">
+                        <div class="skill-icon">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <h3>5. Suivi et contrôle de chantier</h3>
+                        <p class="skill-description">Contrôle des ferraillages. Vérification des quantités exécutées. Validation des situations mensuelles. Réunions de chantier et normes de sécurité.</p>
+                        <button class="btn btn-primary skill-btn" onclick="showSkillDetails('suivi-chantier')">
+                            <i class="fas fa-eye"></i>
+                            Voir plus
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 6. Engagement associatif et entrepreneurial (Enactus) -->
+                <div class="skill-card" data-skill="enactus">
+                    <div class="skill-image">
+                        <div class="image-placeholder">
+                            <img src="Untiqqtled.jpeg" alt="Engagement associatif et entrepreneurial" class="skill-card-image">
+                        </div>
+                    </div>
+                    <div class="skill-content">
+                        <div class="skill-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>6. Engagement associatif et entrepreneurial (Enactus)</h3>
+                        <p class="skill-description">Projets à impact social et environnemental. Solutions innovantes BTP. Travail d'équipe pluridisciplinaire et coordination de projets associatifs.</p>
+                        <button class="btn btn-primary skill-btn" onclick="showSkillDetails('enactus')">
+                            <i class="fas fa-eye"></i>
+                            Voir plus
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets -->
+    <section id="projets" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projets Réalisés</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+					<div class="project-image">
+						<img src="pr1im3.jpeg" alt="Photo du projet 1" class="project-photo">
+					</div>
+					<div class="project-content">
+						<h3>🏗 PROJET 1 : CENTRE HOSPITALIER PROVINCIAL MOULAY YACOUB – BADER BETON01</h3>
+						<p class="project-category">📍 LIEU : MOULAY YACOUB – FÈS</p>
+                        <p>📅 PÉRIODE : 21 AVRIL AU 4 JUILLET 2025</p>
+                        <p>🏢 ENTREPRISE : BADER BETON</p>
+                        <p>🎓 TYPE : STAGE DE FIN D'ÉTUDES – TECHNICIEN SPÉCIALISÉ MÉTREUR EN BTP</p>
+                        <h4>🎯 OBJECTIF DU PROJET :</h4>
+                        <p>PARTICIPATION AU SUIVI TECHNIQUE ET ÉCONOMIQUE DES TRAVAUX DE GROS ŒUVRE ET SECOND ŒUVRE POUR LA CONSTRUCTION DU CENTRE HOSPITALIER PROVINCIAL (CHP) DE MOULAY YACOUB, EN APPUI À L’INGÉNIEUR DU PROJET ET AUX ÉQUIPES DU CHANTIER.</p>
+                    </div>
+                    <div class="project-actions"><a href="javascript:void(0)" class="btn btn-primary open-gallery" data-gallery="project1">Voir les maquettes</a></div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="pr2image.jpeg" alt="Photo du projet 2" class="project-photo">
+                    </div>
+                    <div class="project-content">
+                        <h3>🧱 PROJET 2 : CONSTRUCTION DE L’HÔTEL BEN RAHOU À SÉFROU, AMÉNAGEMENT ROUTIER ET PROJET DE DÉVELOPPEMENT AU BÉNIN 01</h3>
+                        <p class="project-category">📍 LIEU : FÈS</p>
+                        <p>📅 PÉRIODE : AVRIL – JUIN 2024</p>
+                        <p>🏢 ENTREPRISE : SEITA – BUREAU D’ÉTUDES TECHNIQUES</p>
+                        <p>🎓 TYPE : STAGE TECHNIQUE (2E ANNÉE – IFMBTP)</p>
+                        <h4>🎯 OBJECTIF DU PROJET :</h4>
+                        <p>RENFORCER LES COMPÉTENCES TECHNIQUES EN ENVIRONNEMENT BUREAU D’ÉTUDES À TRAVERS DES MISSIONS DE MODÉLISATION NUMÉRIQUE, D’ÉTUDE DE STRUCTURE, DE VÉRIFICATION DE PLANS, ET DE COLLABORATION AVEC LES ÉQUIPES CHANTIER.</p>
+                    </div>
+                    <div class="project-actions"><a href="javascript:void(0)" class="btn btn-primary open-gallery" data-gallery="project2">Voir les maquettes</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Expérience -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title experience-title"><i class="fas fa-briefcase"></i><span>Expérience</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="company-header">
+                            <img src="bader-beton.png" alt="BADER BETON" class="company-image">
+                            <h3 class="company-title">Entreprise BADER BETON</h3>
+                        </div>
+                        <div class="experience-meta">
+                            <p class="company"><i class="fas fa-map-marker-alt icon-location"></i> Fès</p>
+                            <p class="period"><i class="fas fa-calendar-alt icon-calendar"></i> 21 Avril - 04 Juillet 2025</p>
+                        </div>
+                        <ul class="experience-tasks">
+                            <li>Réalisation du métré manuel de l'ensemble des éléments de gros œuvre et second œuvre</li>
+                            <li>Extraction des quantités à partir de maquettes numériques (Revit – structure et architecture)</li>
+                            <li>Modélisation architecturale et structurelle sur Revit conforme aux plans d'exécution</li>
+                            <li>Participation à la planification manuelle des tâches et simulation 4D avec Navisworks</li>
+                            <li>Suivi du processus qualité avec le laboratoire</li>
+                            <li>Analyse de l'impact du sol rocheux sur le coût, la planimétrie et les quantités exécutées</li>
+                            <li>Contrôle des attachements et validation des métrés en collaboration avec l'ingénieur du projet</li>
+                            <li>Participation aux réunions de coordination et échanges techniques avec les équipes du chantier</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="company-header">
+                            <img src="expert-ptn.png" alt="EXPERT PTN" class="company-image">
+                            <h3 class="company-title">Bureau d'étude Technique EXPERT PTN</h3>
+                        </div>
+                        <div class="experience-meta">
+                            <p class="company"><i class="fas fa-map-marker-alt icon-location"></i> Fès</p>
+                            <p class="period"><i class="fas fa-calendar-alt icon-calendar"></i> Février 2025</p>
+                        </div>
+                        <ul class="experience-tasks">
+                            <li>Interprétation et analyse des plans et des documents techniques</li>
+                            <li>Quantification et estimation par le métré</li>
+                            <li>Modélisation numérique de la structure et de l'architecture sur Revit</li>
+                            <li>Planification et suivi de projet: plannings avec MS Project et Navisworks</li>
+                            <li>Conception et modélisation 3D architecturale sur ArchiCAD</li>
+                            <li>Élaboration des attachements et décomptes</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="company-header">
+                            <img src="manitrap.png" alt="MANITRAP" class="company-image">
+                            <h3 class="company-title">Bureau d'étude Technique MANITRAP</h3>
+                        </div>
+                        <div class="experience-meta">
+                            <p class="company"><i class="fas fa-map-marker-alt icon-location"></i> Fès</p>
+                            <p class="period"><i class="fas fa-calendar-alt icon-calendar"></i> Janvier 2025</p>
+                        </div>
+                        <ul class="experience-tasks">
+                            <li>Quantification et estimation des travaux de gros œuvre et second œuvre</li>
+                            <li>Conception et dessin de plans techniques</li>
+                            <li>Modélisation numérique de la structure et de l'architecture sur Revit</li>
+                            <li>Suivi de l'état d'avancement et de la qualité des travaux</li>
+                            <li>Coordination des approvisionnements et gestion des stocks de matériaux</li>
+                            <li>Suivi des négociations avec les fournisseurs du secteur BTP</li>
+                            <li>Préparation des bons de commande et des demandes d'achats</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="company-header">
+                            <img src="sahaf.png" alt="SAHAF" class="company-image">
+                            <h3 class="company-title">Entreprise SAHAF IY Hajj deux frères</h3>
+                        </div>
+                        <div class="experience-meta">
+                            <p class="company"><i class="fas fa-map-marker-alt icon-location"></i> Agadir</p>
+                            <p class="period"><i class="fas fa-calendar-alt icon-calendar"></i> Novembre - Décembre 2024</p>
+                        </div>
+                        <ul class="experience-tasks">
+                            <li>Métré des voiries</li>
+                            <li>Contrôle de la qualité du béton</li>
+                            <li>Suivi des travaux d'assainissement des eaux usées et pluviales</li>
+                            <li>Contrôle du nivellement des plans VRD</li>
+                            <li>Étude des ouvrages</li>
+                            <li>Vérification des coupes et des armatures</li>
+                            <li>Contrôle des alignements horizontaux et des pentes</li>
+                            <li>Suivi de l'avancement des travaux sur le terrain</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="company-header">
+                            <img src="seita.png" alt="SEITA" class="company-image">
+                            <h3 class="company-title">Bureau d'étude Technique SEITA</h3>
+                        </div>
+                        <div class="experience-meta">
+                            <p class="company"><i class="fas fa-map-marker-alt icon-location"></i> Fès</p>
+                            <p class="period"><i class="fas fa-calendar-alt icon-calendar"></i> Avril - Juin 2024</p>
+                        </div>
+                        <ul class="experience-tasks">
+                            <li>Modélisation des maquettes avec Revit</li>
+                            <li>Quantification et analyse avec CYPE Project</li>
+                            <li>Dessin 2D sur AutoCAD</li>
+                            <li>Suivi de chantier</li>
+                            <li>Vérification du nivellement</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Portfolio Maître d'Œuvre. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
